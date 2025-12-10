@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-25T10:00:04 IST" name="Default suite" finished-at="2025-11-25T10:00:09 IST" duration-ms="5141">
+    <groups>
+    </groups>
+    <test started-at="2025-11-25T10:00:04 IST" name="Default test" finished-at="2025-11-25T10:00:09 IST" duration-ms="5141">
+      <class name="files.DynamicJson">
+        <test-method signature="addBook(java.lang.String,java.lang.String)[pri:0, instance:files.DynamicJson@689604d9]" started-at="2025-11-25T10:00:04 IST" name="addBook" data-provider="BooksData" finished-at="2025-11-25T10:00:08 IST" duration-ms="4642" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dfjsdhfkushd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[34245345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addBook -->
+        <test-method signature="addBook(java.lang.String,java.lang.String)[pri:0, instance:files.DynamicJson@689604d9]" started-at="2025-11-25T10:00:08 IST" name="addBook" data-provider="BooksData" finished-at="2025-11-25T10:00:09 IST" duration-ms="227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[dfjskushd]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addBook -->
+        <test-method signature="addBook(java.lang.String,java.lang.String)[pri:0, instance:files.DynamicJson@689604d9]" started-at="2025-11-25T10:00:09 IST" name="addBook" data-provider="BooksData" finished-at="2025-11-25T10:00:09 IST" duration-ms="153" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[adwaqdaw]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3235]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addBook -->
+      </class> <!-- files.DynamicJson -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
